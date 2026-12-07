@@ -4,7 +4,7 @@ const skillGroups = [
     skills: ['C#', '.NET', 'ASP.NET Core', 'TypeScript', 'Angular', 'React'],
   },
   {
-    title: 'Bancos de Dados',
+    title: 'Bancos de dados',
     skills: ['SQL Server', 'PostgreSQL', 'Oracle', 'MongoDB', 'Redis', 'Entity Framework'],
   },
   {
@@ -20,23 +20,19 @@ const skillGroups = [
 export function Skills() {
   return (
     <section className="section" id="skills">
-      <div className="section__inner">
-        <div className="section-divider">// skills</div>
+      <div className="wrap">
+        <div className="section__head">
+          <h2 className="section__title">Habilidades</h2>
+        </div>
 
-        <div className="stagger-children">
+        <dl>
           {skillGroups.map((group) => (
-            <div className="skills__group animate-fade-in" key={group.title}>
-              <h3 className="skills__group-title">{group.title}</h3>
-              <div className="flex-wrap">
-                {group.skills.map((skill) => (
-                  <span className="badge" key={skill}>
-                    {skill}
-                  </span>
-                ))}
-              </div>
+            <div className="skill-row" key={group.title}>
+              <dt>{group.title}</dt>
+              <dd>{group.skills.join(', ')}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </div>
     </section>
   );

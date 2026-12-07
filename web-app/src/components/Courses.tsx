@@ -24,20 +24,19 @@ const courses = [
 export function Courses() {
   return (
     <section className="section" id="courses">
-      <div className="section__inner">
-        <div className="section-divider">// courses</div>
-
-        <div className="grid-3">
-          {courses.map((course) => (
-            <div className="card" key={course.title}>
-              <h3 className="course-card__title">{course.title}</h3>
-              <div className="course-card__meta">
-                <span className="course-card__platform">{course.platform}</span>
-                <span>{course.year}</span>
-              </div>
-            </div>
-          ))}
+      <div className="wrap">
+        <div className="section__head">
+          <h2 className="section__title">Cursos</h2>
         </div>
+
+        {courses.map((course) => (
+          <div className="course" key={course.title}>
+            <h3 className="course__title">{course.title}</h3>
+            <span className="course__meta">
+              {course.platform}, {course.year}
+            </span>
+          </div>
+        ))}
       </div>
     </section>
   );

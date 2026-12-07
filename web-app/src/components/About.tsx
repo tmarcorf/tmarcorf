@@ -1,18 +1,22 @@
-import { yearsOfExperience } from "../constants/info";
+import { yearsOfExperience } from '../constants/info';
 
 export function About() {
   return (
     <section className="section" id="about">
-      <div className="section__inner">
-        <div className="section-divider">// about</div>
+      <div className="wrap">
+        <div className="section__head">
+          <h2 className="section__title">Sobre</h2>
+        </div>
 
-        <div className="about__content">
+        <div className="about">
           <div className="about__text">
             <p>
               Desenvolvedor de Software com mais de{' '}
-              <span className="about__highlight">{yearsOfExperience} anos de experiência</span> em
-              tecnologias como .NET, C#, ASP.NET Core, SQL Server, Docker, Git e
-              práticas de Clean Code.
+              <span className="about__highlight">
+                {yearsOfExperience} anos de experiência
+              </span>{' '}
+              em tecnologias como .NET, C#, ASP.NET Core, SQL Server, Docker, Git
+              e práticas de Clean Code.
             </p>
             <p>
               Forte atuação no desenvolvimento back-end, com experiência também no
@@ -27,62 +31,26 @@ export function About() {
             </p>
           </div>
 
-          <div className="about__code-block">
-            <div className="about__code-header">
-              <span className="about__code-dots" aria-hidden="true" />
-              <span>Developer.cs</span>
-            </div>
-            <pre className="about__code">
-              <code>
-                <span className="kw">public class</span>{" "}
-                <span className="type">Developer</span>
-                {"\n"}
-                {"{"}
-                {"\n"}
-                {"    "}
-                <span className="kw">public string</span>{" "}
-                Name =&gt; <span className="str">"Marco Túlio"</span>;
-                {"\n"}
-                {"    "}
-                <span className="kw">public string</span>{" "}
-                Role =&gt; <span className="str">".NET Developer"</span>;
-                {"\n"}
-                {"    "}
-                <span className="kw">public int</span>{" "}
-                Experience =&gt; <span className="num">{yearsOfExperience}</span>;{" "}
-                <span className="cmt">// years</span>
-                {"\n\n"}
-                {"    "}
-                <span className="kw">public string</span>[] Stack =&gt;
-                {"\n"}
-                {"    "}
-                [
-                {"\n"}
-                {"        "}
-                <span className="str">"C#"</span>,
-                {"\n"}
-                {"        "}
-                <span className="str">".NET"</span>,
-                {"\n"}
-                {"        "}
-                <span className="str">"ASP.NET Core"</span>,
-                {"\n"}
-                {"        "}
-                <span className="str">"SQL Server"</span>,
-                {"\n"}
-                {"        "}
-                <span className="str">"PostgreSQL"</span>,
-                {"\n"}
-                {"        "}
-                <span className="str">"Docker"</span>
-                {"\n"}
-                {"    "}
-                ];
-                {"\n"}
-                {"}"}
-              </code>
-            </pre>
-          </div>
+          <aside className="facts" aria-label="Resumo profissional">
+            <dl>
+              <div>
+                <dt>Atuação</dt>
+                <dd>Back-end .NET e certificação digital</dd>
+              </div>
+              <div>
+                <dt>Empresa</dt>
+                <dd>Lacuna Software</dd>
+              </div>
+              <div>
+                <dt>Formação</dt>
+                <dd>Sistemas de Informação, UFG</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>C#, .NET, ASP.NET Core, SQL Server, PostgreSQL</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </div>
     </section>
